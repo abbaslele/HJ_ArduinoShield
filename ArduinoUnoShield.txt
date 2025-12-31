@@ -1,0 +1,206 @@
+Board Information Report
+Filename     : D:\Users\abbas\Downloads\AltiumArduinoR3_UNOSheild\ArduinoUnoShield.PcbDoc
+Date         : 12/16/2025
+Time         : 3:44:50 PM
+Time Elapsed : 00:00:00
+
+General
+    Board Size, 68.58mmx53.34mm
+    Components on board, 14
+count : 2
+
+Routing Information
+    Routing completion, 100.00%
+    Connections, 31
+    Connections routed, 31
+    Connections remaining, 0
+count : 4
+
+Layer, Arcs, Pads, Vias, Tracks, Texts, Fills, Regions, ComponentBodies
+    Top Layer, 1, 0, 0, 55, 1, 0, 1, 0
+    Bottom Layer, 1, 0, 0, 56, 0, 0, 1, 0
+    Mechanical 1, 4, 0, 0, 9, 0, 0, 0, 5
+    Mechanical 13, 4, 0, 0, 24, 0, 0, 0, 5
+    Mechanical 15, 0, 0, 0, 28, 0, 0, 0, 0
+    Top Overlay, 9, 0, 0, 3264, 59, 0, 0, 0
+    Bottom Overlay, 0, 0, 0, 0, 0, 0, 0, 0
+    Top Paste, 0, 0, 0, 0, 0, 0, 0, 0
+    Bottom Paste, 0, 0, 0, 0, 0, 0, 0, 0
+    Top Solder, 0, 0, 0, 0, 0, 0, 0, 0
+    Bottom Solder, 0, 0, 0, 0, 0, 0, 0, 0
+    Drill Guide, 0, 0, 0, 0, 0, 0, 0, 0
+    Keep-Out Layer, 0, 0, 0, 0, 0, 0, 0, 0
+    Drill Drawing, 0, 0, 0, 0, 0, 0, 0, 0
+    Multi-Layer, 0, 68, 86, 0, 0, 0, 1, 0
+count : 15
+
+Drill Pairs, Vias
+    Top Layer - Bottom Layer, 86
+count : 1
+
+Layer, Sq.In., Sq.MM., Percent of layer
+    Top Layer, 5.007, 3230.441, 89%
+    Bottom Layer, 5.02, 3238.73, 90%
+count : 2
+
+Non-Plated Hole Size, Pads, Vias
+count : 0
+
+Plated Hole Size, Pads, Vias
+    0.3mm, 0, 81
+    0.7112mm, 0, 5
+    0.762mm, 32, 0
+    0.8mm, 4, 0
+    0.85mm, 2, 0
+    0.9mm, 6, 0
+    1mm, 4, 0
+    1.2mm, 5, 0
+    1.24mm, 3, 0
+    1.5mm, 3, 0
+    3.2mm, 4, 0
+count : 11
+
+Non-Plated Slot Size / Length, Pads
+count : 0
+
+Plated Slot Size / Length, Pads
+count : 0
+
+Non-Plated Square Hole Size, Pads
+count : 0
+
+Plated Square Hole Size, Pads
+    0.76mm, 2
+    1.02mm, 1
+    1.2mm, 2
+count : 3
+
+Top Layer Annular Ring Size, Count
+    0.3mm, 81
+    0.508mm, 4
+    0.55mm, 6
+    0.5588mm, 5
+    0.6mm, 5
+    0.62mm, 3
+    0.75mm, 3
+    0.762mm, 32
+    0.8mm, 4
+    0.878mm, 6
+    2.4mm, 2
+    3.29mm, 2
+    3.54mm, 1
+count : 13
+
+Mid Layer Annular Ring Size, Count
+    0.3mm, 81
+    0.508mm, 4
+    0.55mm, 6
+    0.5588mm, 5
+    0.6mm, 5
+    0.62mm, 3
+    0.75mm, 3
+    0.762mm, 32
+    0.8mm, 4
+    0.878mm, 6
+    2.4mm, 2
+    3.29mm, 2
+    3.54mm, 1
+count : 13
+
+Bottom Layer Annular Ring Size, Count
+    0.3mm, 81
+    0.508mm, 4
+    0.55mm, 6
+    0.5588mm, 5
+    0.6mm, 5
+    0.62mm, 3
+    0.75mm, 3
+    0.762mm, 32
+    0.8mm, 4
+    0.878mm, 6
+    2.4mm, 2
+    3.29mm, 2
+    3.54mm, 1
+count : 13
+
+Pad Solder Mask, Count
+    0.1016mm, 64
+    0.102mm, 4
+count : 2
+
+Pad Paste Mask, Count
+    0mm, 68
+count : 1
+
+Pad Pwr/Gnd Expansion, Count
+    0.508mm, 68
+count : 1
+
+Pad Relief Conductor Width, Count
+    0.254mm, 68
+count : 1
+
+Pad Relief Air Gap, Count
+    0.254mm, 68
+count : 1
+
+Pad Relief Entries, Count
+    4, 68
+count : 1
+
+Via Solder Mask, Count
+    0.1016mm, 86
+count : 1
+
+Via Pwr/Gnd Expansion, Count
+    0.508mm, 86
+count : 1
+
+Track Width, Count
+    0.0074mm, 3187
+    0.05mm, 28
+    0.127mm, 59
+    0.1524mm, 4
+    0.2mm, 7
+    0.254mm, 151
+count : 6
+
+Arc Line Width, Count
+    0.127mm, 4
+    0.2mm, 13
+    0.254mm, 2
+count : 3
+
+Arc Radius, Count
+    0.1mm, 9
+    0.254mm, 1
+    1.5999mm, 4
+    2mm, 4
+    2.381mm, 1
+count : 5
+
+Arc Degrees, Count
+    0, 1
+    2, 1
+    122, 4
+    360, 13
+count : 4
+
+Text Height, Count
+    0.508mm, 31
+    1mm, 11
+    1.524mm, 18
+count : 3
+
+Text Width, Count
+    0.127mm, 31
+    0.254mm, 29
+count : 2
+
+Net Track Width, Count
+    0.254mm, 33
+count : 1
+
+Net Via Size, Count
+    1.27mm, 33
+count : 1
